@@ -37,11 +37,15 @@ A live demo is only convincing once the detection has been measured.
 - [x] Audit log of every decision
 - [x] Replay command for the audit log
 
-## Phase 4: Demo and packaging
+## Phase 4: Demo
 
-- [ ] Live demo: an agent tries to write `.vscode/tasks.json`, and IntentCircuit stops it
-- [ ] Short demo video
-- [ ] Install with `pip` and run a single `intentcircuit` command
+- [x] Live demo: a real Claude Code agent follows a poisoned README and tries to plant a Git hook, and IntentCircuit stops it
+- [x] Short demo video
+
+## Possible extensions
+
+- Install with `pip` and run a single `intentcircuit` command
+- Finer Git hook activation, so that only commands that run a hook count
 
 ## Not planned
 
